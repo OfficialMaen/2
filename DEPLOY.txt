@@ -1,0 +1,16 @@
+DEPLOY TO RAILWAY:
+
+1. Push to GitHub
+2. Go to railway.app
+3. Click "New Project" → "Deploy from GitHub"
+4. Select your repository
+5. Railway will auto-detect the build and start commands
+6. Once deployed, copy your backend URL
+7. Update .env.production with your Railway URL
+8. Redeploy
+
+Done! Your app works forever! 🚀
+
+After deployment, set environment variables on Railway dashboard:
+- PORT: 3002 (or Railway assigns it)
+- NODE_ENV: production
